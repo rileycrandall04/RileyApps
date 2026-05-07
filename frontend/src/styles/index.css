@@ -1,0 +1,43 @@
+@import "./themes.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-bg text-fg font-sans antialiased;
+  color-scheme: light dark;
+}
+
+[data-theme="dark"] body {
+  color-scheme: dark;
+}
+
+@layer components {
+  .card {
+    @apply bg-surface border border-border rounded-card shadow-sm p-4;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg
+           px-3 py-2 text-sm font-medium border border-border bg-surface
+           hover:bg-elev transition-colors;
+  }
+
+  .btn-primary {
+    @apply bg-accent text-accent-fg border-accent hover:opacity-90;
+  }
+
+  .btn-danger {
+    @apply text-danger border-danger/50 hover:bg-danger/10;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm
+           focus:outline-none focus:ring-2 focus:ring-accent;
+  }
+}

@@ -1,0 +1,53 @@
+/*
+ * Theme tokens. Each theme overrides the same set of CSS variables.
+ * Add a new theme by adding a `[data-theme="name"]` block and listing it in lib/theme.ts.
+ */
+
+:root,
+[data-theme="light"] {
+  --bg:        253 251 247;
+  --surface:   255 255 255;
+  --elev:      244 240 230;
+  --fg:         33  37  41;
+  --muted:     117 117 117;
+  --accent:     38 129 125;
+  --accent-fg: 255 255 255;
+  --border:    222 218 208;
+  --danger:    198  40  40;
+}
+
+[data-theme="dark"] {
+  --bg:         16  20  24;
+  --surface:    24  29  35;
+  --elev:       33  40  48;
+  --fg:        236 238 240;
+  --muted:     154 162 170;
+  --accent:     90 197 192;
+  --accent-fg:  10  20  20;
+  --border:     45  53  62;
+  --danger:    229  85  85;
+}
+
+[data-theme="parchment"] {
+  --bg:        243 235 215;
+  --surface:   249 242 224;
+  --elev:      232 220 196;
+  --fg:         62  46  30;
+  --muted:     120 100  78;
+  --accent:    162  98  35;
+  --accent-fg: 249 242 224;
+  --border:    206 188 152;
+  --danger:    160  52  30;
+}
+
+[data-theme="calm"] {
+  --bg:        236 241 240;
+  --surface:   246 250 249;
+  --elev:      221 232 230;
+  --fg:         42  60  65;
+  --muted:     108 132 138;
+  --accent:     94 158 152;
+  --accent-fg: 246 250 249;
+  --border:    206 220 218;
+  --danger:    180  82  78;
+}
